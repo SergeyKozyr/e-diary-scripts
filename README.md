@@ -12,7 +12,7 @@ source venv/bin/activate
 - Следовать [инструкции](https://github.com/devmanorg/e-diary/) запуска
 - Заполнить бд данными, исходя из [описания](https://github.com/devmanorg/e-diary/?tab=readme-ov-file#%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B5%D0%B9) моделей
 ## Применение
-- Скачать файл `scripts.py`, поместить в корневую директорию проекта, рядом с файлом `manage.py` 
+- Скачать файл `scripts.py`, поместить в корневую директорию проекта дневника, рядом с файлом `manage.py` 
 - В терминале запустить django-shell:
 ```shell
 python manage.py shell
@@ -29,4 +29,4 @@ scripts.create_commendation(name, 'Математика')
 ```
 - Перейти на сайт, найти ученика, убедиться что данные изменились
 ## Цель проекта
-    Код написан в образовательных целях на онлайн-курсе для веб-разработчиков [dvmn.org](https://dvmn.org/).
+Код написан в образовательных целях на онлайн-курсе для веб-разработчиков [dvmn.org](https://dvmn.org/).
